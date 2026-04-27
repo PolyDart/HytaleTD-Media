@@ -1,0 +1,7 @@
+Gameplay instructions are also located in-game on the TUTORIAL button of the TD menu.
+
+![Page1](ReadMeStuff/TutorialFromGame.png)
+
+![Page2](ReadMeStuff/TutorialFromGamePage2.png)
+
+![GameplayVideo](https://www.youtube.com/watch?v=JhR956pmAqU)
