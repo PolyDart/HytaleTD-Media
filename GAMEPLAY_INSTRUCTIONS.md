@@ -4,4 +4,4 @@ Gameplay instructions are also located in-game on the TUTORIAL button of the TD 
 
 ![Page2](ReadMeStuff/TutorialFromGamePage2.png)
 
-![GameplayVideo](https://www.youtube.com/watch?v=JhR956pmAqU)
+[![Gameplay Overview](https://img.youtube.com/vi/JhR956pmAqU/maxresdefault.jpg)](https://www.youtube.com/watch?v=JhR956pmAqU)
